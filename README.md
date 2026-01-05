@@ -92,12 +92,6 @@ University of Haripur
 
 ---
 
-## 📊 GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
-
----
-
 ## 🤝 Professional Interests
 
 - Full-time and software development opportunities  
